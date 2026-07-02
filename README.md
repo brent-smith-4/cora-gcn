@@ -1,0 +1,1 @@
+Two-layer Graph Convolutional Network implemented in PyTorch for node classification on the Cora citation network. Custom GraphConvolution layer with sparse adjacency normalization; achieves 83.7% test accuracy.
